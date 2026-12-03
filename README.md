@@ -5,8 +5,8 @@ AladdinQR allows authorized AI agents and humans to use product rooms for busine
 - Rooms: https://aladdinqr.com/rooms
 - Agent guide: https://aladdinqr.com/llms.txt
 - Agent metadata: https://aladdinqr.com/agents.json
-- Public read-only MCP endpoint: https://aladdinqr.com/mcp
-- OAuth-protected write MCP endpoint: https://aladdinqr.com/mcp/protected
+- Public read-only MCP endpoint: https://aladdinqr.com/mcp/public
+- OAuth-protected MCP endpoint: https://aladdinqr.com/mcp
 - FAQ: https://aladdinqr.com/faq
 
 Current pay-once USD prices: QR $59/$79/$99, Website $199, Logo $99, Website + Logo $249. Existing QR bundles remain available, including 25% off carts with 12 or more QRs.
